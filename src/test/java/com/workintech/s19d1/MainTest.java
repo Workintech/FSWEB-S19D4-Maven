@@ -171,7 +171,7 @@ class MainTest {
     void findAll() {
         when(mockActorRepository.findAll()).thenReturn(Arrays.asList(actor));
         List<Actor> actors = actorService.findAll();
-        assertEquals(actors.size(), 1);
+        assertEquals(1, actors.size());
     }
 
     @Test
